@@ -1,4 +1,4 @@
-The bot has currently the following commands available for use:
+The bot has currently the following commands available for use. Bear in mind that not all commands may be enabled for all chats - they can be enabled and disabled by config.
 
 * [Public commands](#public-commands)
     * [`/excel`](#excel)
