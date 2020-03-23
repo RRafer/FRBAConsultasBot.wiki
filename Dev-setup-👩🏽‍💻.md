@@ -18,4 +18,4 @@ DATABASE_NAME=telegrambot # the name of your database
 
 The bot needs other people's code to work. Open a console and run `npm install` to get a fresh install on all dependencies!
 
-After that's done, run `node bot` to start up your bot. Remember you'll have to invite him to whatever chats you want to use to test it!
+After that's done, run `node bot` to start up your bot. Remember you'll have to invite them to whatever chats you want to use to test it!
