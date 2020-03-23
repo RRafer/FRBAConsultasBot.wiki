@@ -10,8 +10,7 @@ You'll need a series of environment variables that will ensure your local versio
 
 ```zsh
 BOT_TOKEN=blablabla # a token for your personal bot version. get one by speaking with @BotFather at Telegram
-DATABASE_URL=mongodb://localhost:27017 # the URL to your database
-DATABASE_NAME=telegrambot # the name of your database
+DATABASE_URL=mongodb://localhost:27017/telegrambot # the URL to your database
 ```
 
 ## Packages and bot startup
