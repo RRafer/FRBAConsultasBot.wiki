@@ -2,7 +2,9 @@ If you're a developer and are looking to contribute, you probably want to set up
 
 ## Tooling
 
-We recommend you download and set up [VSCodium](https://vscodium.com) and download [NodeJS 10.x](https://nodejs.org/dist/latest-v10.x/) (we still have to dockerize the project, yeah, we know). With that set up, clone the repo!
+We recommend you download and set up [VSCodium](https://vscodium.com) and download [NodeJS 10.x](https://nodejs.org/dist/latest-v10.x/) (we still have to dockerize the project, yeah, we know). We also have [a  private Trello](https://trello.com/b/2D9FRvbU/progreso-bot-telegram) that's used to track what the hell we should work on.
+
+With all that set up, clone the repo!
 
 ## Environment variables
 
