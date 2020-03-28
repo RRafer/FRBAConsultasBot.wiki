@@ -18,6 +18,12 @@ Displays a helpful message with a link to our wonderful Professors' excel. We're
 
 Returns a link to [Let Me Google That For You](https://lmgtfy.com) for a given text, to teach the least sharp students how to google things.
 
+## Private commands
+
+### `/start`
+
+Initializes the bot and send a beautiful welcome message with the purpose of the bot. This command doesn't work on group chat
+
 ## Admin commands
 
 The following commands can be used only by admins and owners in a chat containing the FRBA bot.
