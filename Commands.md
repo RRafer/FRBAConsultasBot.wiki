@@ -3,6 +3,7 @@ The bot has currently the following commands available for use. Bear in mind tha
 * [Public commands](#public-commands)
     * [`/excel`](#excel)
     * [`/google`](#google-text)
+    * [`/links`](#links)
 * [Admin commands](#admin-commands)
     * [`/nuke` and `/denuke`](#nuke-and-denuke)
 
@@ -17,6 +18,10 @@ Displays a helpful message with a link to our wonderful Professors' excel. We're
 ### `/google {text}`
 
 Returns a link to [Let Me Google That For You](https://lmgtfy.com) for a given text, to teach the least sharp students how to google things.
+
+
+### `/links`
+Returns a list of links to the groups that have been loaded into the database.
 
 ## Private commands
 
